@@ -1,3 +1,7 @@
+- title: Subdividing simplicial virtual resolutions with homology
+  authors: Eric Nathan Stucky and Jay Yang
+  arXiv: 2601.18755
+
 - title: Cellular free resolutions for normalizations of toric ideals
   authors: Christine Berkesch, Lauren Cranton Heller, Gregory G. Smith, and Jay Yang
   arXiv: 2512.17871
@@ -37,7 +41,7 @@
 - title: Asymptotic degree of random monomial ideals
   authors: Lily Silverstein, Dane Wilburne, and Jay Yang
   arXiv: 2009.05174
-  doi: 10.1090/bproc/72
+  doi: 10.1216/jca.2023.15.99
   journal: Journal of Commutative Algebra
 
 - title: Characteristic dependence of syzygies of random monomial ideals
