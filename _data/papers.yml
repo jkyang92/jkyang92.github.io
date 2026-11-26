@@ -1,7 +1,15 @@
+- title: Constructing toric diagonal modules with short linear resolutions
+  authors: Jay Yang
+  arXiv: 2611.27025
+
 - title: Subdividing simplicial virtual resolutions with homology
   authors: Eric Nathan Stucky and Jay Yang
   arXiv: 2601.18755
 
+- title: A Macaulay2-Lean interface for proofs in Lean
+  author: Matthew Ballard, Anton Leykin, Michael E. Stillman, Damiano Testa, Douglas A. Torrance, and Jay Yang
+  journal: Proceedings of the International Congress on Mathematical Software 2026
+  
 - title: Cellular free resolutions for normalizations of toric ideals
   authors: Christine Berkesch, Lauren Cranton Heller, Gregory G. Smith, and Jay Yang
   arXiv: 2512.17871
